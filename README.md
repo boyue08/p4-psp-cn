@@ -27,7 +27,8 @@ GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p
 - 译名标准：人物、人格面具等专有名词以 PSV《女神异闻录4 黄金版》港版官方中文为准。
 - 语音说明：源版本为 PS2 美版，游戏内语音为英文原声，不是日文配音；本整合包未替换语音。
 - XMB 背景音乐：已在 EBOOT.PBP 的 SND0 段加入取自游戏自带开场动画音轨的《Pursuing My True Self》29.2 秒无缝循环片段（ATRAC3 132 kbps，483,600 字节）；在 PSP 实机 XMB 和 PPSSPP 的 XMB 界面选中图标时播放，普通游戏列表不播放；PSP 实机 XMB 与 PPSSPP XMB 界面均已实测可播放。
-- 实机启动修复：已定位并修复 PSP 实机启动黑屏崩溃（DATA.1 的 help/datMsg.pak 内 datAccessoryHelp.bmd、datQuestHelp.bmd 文件名曾被翻译写回覆盖）；DATA.1 校验值同步更新，修复后尚待实机复测确认。
+- 实机启动修复：已定位并修复 PSP 实机启动黑屏崩溃（DATA.1 的 help/datMsg.pak 内 datAccessoryHelp.bmd、datQuestHelp.bmd 文件名曾被翻译写回覆盖）；DATA.1 校验值同步更新，并已在 PSP-3000（6.61 PRO-C）实机复测可正常进入游戏。
+- 角色姓名与界面贴图：补译 DATA.1 全局角色姓名表与 p4data.bin 姓名/姓氏/短名表（如 Yosuke→阳介、Chie→千枝、Teddie→小熊）；中文化 INIT/CAMP.BIN 的野外 HUD 星期与时段贴图（fld_01/fld_03/fld_06）以及 SCHEDULER/DATE_CHANGE.BIN 的时段/日历贴图（time_change/day_shift）。
 
 ## 按键布局
 

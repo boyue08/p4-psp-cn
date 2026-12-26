@@ -87,19 +87,25 @@ GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p
    低于 PSP 的 500 KB 限制，XMB 选中本游戏图标时自动播放。
 7. 修复 PSP 实机启动黑屏崩溃：翻译写回时误覆盖了 DATA.1 中 help/datMsg.pak
    内的 datAccessoryHelp.bmd 与 datQuestHelp.bmd 文件名，导致启动时资源查找
-   返回空指针并退回 XMB；现已恢复这两个文件名，并重新同步 DATA.1。
-   （修复后尚待 PSP 实机复测确认。）
+   返回空指针并退回 XMB；现已恢复这两个文件名，重新同步 DATA.1，并已在
+   PSP-3000（6.61 PRO-C）实机复测可正常进入游戏。
 8. 补译 p4data.bin 中 94 条地点与设施名称（客厅、自己的房间、存档点、冰箱、
    工作台等），修复游戏右下角地点标签仍显示英文的问题。
+9. 补译角色姓名表：DATA.1 的全局角色全名/短名表与 p4data.bin 的全名、姓氏、
+   短名表（如 Yosuke→阳介、Chie→千枝、Yukiko→雪子、Teddie→小熊），修复
+   剧情对话姓名条仍显示英文的问题。
+10. 中文化界面 HUD 与日程贴图：INIT/CAMP.BIN 的 fld_01/fld_03/fld_06 星期与
+    时段文字（周一至周日单字、清晨/上午/午休/下午/傍晚/白天/放学后），以及
+    SCHEDULER/DATE_CHANGE.BIN 的 time_change/day_shift 时段与星期文字。
 
 
 六、关键文件校验值（SHA-256 前 16 位）
 ------------------------------------------------------------
 EBOOT.PBP    29B8BD9831511BDE
-p4data.bin   D54F6FE34D19A7D8
+p4data.bin   2EF207496C10551A
 p4str.bin    12FE395F729B3A8D
 DATA.0       362AB2726B6CB2E9
-DATA.1       039C5C6D14CB4691
+DATA.1       CADF9A1FFA9717F6
 BTL.0        3DE52A1196D54F93
 P4CN.FNT     23E9B2C6BC74C049
 
