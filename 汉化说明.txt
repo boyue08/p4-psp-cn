@@ -99,9 +99,9 @@ GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p
     时段文字（星期单字一至日、清晨/上午/午休/下午/傍晚/白天/放学后），以及
     SCHEDULER/DATE_CHANGE.BIN 的 time_change/day_shift 时段与星期文字。
 11. 补完战斗与结算界面：向 BTL.0 的 BATTLE/MSG.TBL 写入中文阿尔卡纳、技能、
-    敌人与人格面具名称（共改动 9587 字节）；重绘战斗命令/帮助/战术/状态提示与
-    结算贴图（BTLPNLOP.BIN、BTLPANEL.BIN、SIMPLE_W/S、SHUFFLE_W/S、
-    SF_TIME00.SPR）；补译 p4data.bin 中攻击、技能、道具、战术、逃跑、防御、
+    敌人与人格面具名称（共改动 9587 字节）；重绘战斗命令/帮助/战术/状态提示/弧形指令标识
+    COMMAND 与结算贴图（BTLPNLOP.BIN、BTLPANEL.BIN、SIMPLE_W/S、
+    SHUFFLE_W/S、SF_TIME00.SPR）；补译 p4data.bin 中攻击、技能、道具、战术、逃跑、防御、
     召唤、更换人格面具、总攻击、魔力、敏捷、幸运等 33 处战斗/属性标签。
 12. 补完剧情对话姓名栏：修正 DATA.1 中脚本姓名池、全局全名/短名表及相关对话
     姓名条目，阳介、小熊、千枝、另一个千枝、神秘小熊、伊戈尔、雪子、菜菜子、
@@ -115,7 +115,7 @@ p4data.bin   BED968C9D3AB6CAE
 p4str.bin    12FE395F729B3A8D
 DATA.0       362AB2726B6CB2E9
 DATA.1       FA3E8F209E9C74BB
-BTL.0        29B0AA28EE9976FF
+BTL.0        FFCE21679AC16B13
 P4CN.FNT     23E9B2C6BC74C049
 
 （如需确认复制是否完整，可在 PowerShell 里用
