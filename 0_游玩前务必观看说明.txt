@@ -23,7 +23,7 @@ GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p
   里面可能保留旧文本或旧图标；请使用游戏内存档或重新开始游戏。
 · EBOOT 已加入 XMB 选中音乐（取自游戏自带开场曲的 29.2 秒循环片段）；
   该音乐在 PSP 实机 XMB 和 PPSSPP 的 XMB 界面选中图标时播放（普通游戏列表不播放）；
-  PPSSPP XMB 已实测可播放，PSP 实机 XMB 尚未专门试听确认。
+  PSP 实机 XMB 与 PPSSPP XMB 界面均已实测可播放。
 · 本包不包含 PPSSPP 模拟器。将 P4 文件夹完整复制到
   PPSSPP\memstick\PSP\GAME\P4\ 或 PSP 记忆棒 ms0:/PSP/GAME/P4/ 下运行。
 · 原 GitHub 项目地址：https://github.com/dreikk91/persona4-psp
