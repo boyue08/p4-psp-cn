@@ -1,7 +1,7 @@
 《女神异闻录4》PSP 原生移植版 · 汉化整合版 使用说明
 版本日期：2026-12-26
 作者：伯约
-GitHub 仓库：https://github.com/boyue08/p4-psp-cn
+GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p4-psp-cn
 文本翻译方式：AI 辅助翻译（DeepSeek V4.1 Flash），伯约负责分页组织、推进翻译、
 统一术语、整理写回与整合验证。
 转载请注明作者“伯约”及原项目地址。

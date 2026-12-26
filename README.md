@@ -4,7 +4,7 @@ PSP 原生移植版《女神异闻录4》汉化说明与文档仓库。
 
 作者：**伯约**
 
-GitHub 仓库：https://github.com/boyue08/p4-psp-cn
+GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p4-psp-cn
 
 > **游玩前请先阅读 [0_游玩前务必观看说明.txt](./0_游玩前务必观看说明.txt) 与 [使用说明.txt](./使用说明.txt)。**
 
