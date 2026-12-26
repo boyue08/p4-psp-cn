@@ -89,12 +89,14 @@ GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p
    内的 datAccessoryHelp.bmd 与 datQuestHelp.bmd 文件名，导致启动时资源查找
    返回空指针并退回 XMB；现已恢复这两个文件名，并重新同步 DATA.1。
    （修复后尚待 PSP 实机复测确认。）
+8. 补译 p4data.bin 中 94 条地点与设施名称（客厅、自己的房间、存档点、冰箱、
+   工作台等），修复游戏右下角地点标签仍显示英文的问题。
 
 
 六、关键文件校验值（SHA-256 前 16 位）
 ------------------------------------------------------------
 EBOOT.PBP    29B8BD9831511BDE
-p4data.bin   6B825327CC69FD81
+p4data.bin   D54F6FE34D19A7D8
 p4str.bin    12FE395F729B3A8D
 DATA.0       362AB2726B6CB2E9
 DATA.1       039C5C6D14CB4691

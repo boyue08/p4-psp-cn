@@ -3,7 +3,7 @@
 SHA-256 前 16 位
 ============================================================
 EBOOT.PBP    29B8BD9831511BDE
-p4data.bin   6B825327CC69FD81
+p4data.bin   D54F6FE34D19A7D8
 p4str.bin    12FE395F729B3A8D
 DATA.0       362AB2726B6CB2E9
 DATA.1       039C5C6D14CB4691
