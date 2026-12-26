@@ -95,7 +95,7 @@ GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p
    短名表（如 Yosuke→阳介、Chie→千枝、Yukiko→雪子、Teddie→小熊），修复
    剧情对话姓名条仍显示英文的问题。
 10. 中文化界面 HUD 与日程贴图：INIT/CAMP.BIN 的 fld_01/fld_03/fld_06 星期与
-    时段文字（周一至周日单字、清晨/上午/午休/下午/傍晚/白天/放学后），以及
+    时段文字（星期单字一至日、清晨/上午/午休/下午/傍晚/白天/放学后），以及
     SCHEDULER/DATE_CHANGE.BIN 的 time_change/day_shift 时段与星期文字。
 
 
