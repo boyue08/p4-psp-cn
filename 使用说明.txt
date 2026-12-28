@@ -1,5 +1,5 @@
 《女神异闻录4》PSP 原生移植版 · 汉化整合版 使用说明
-版本：v1.1（2026-12-27，基线 b959）
+版本：v1.1.2（2026-12-28，基线 b959）
 作者：伯约
 GitHub 说明文档仓库（不含游戏本体）：https://github.com/boyue08/p4-psp-cn
 文本翻译方式：AI 辅助翻译（DeepSeek V4.1 Flash），伯约负责分页组织、推进翻译、
@@ -65,9 +65,9 @@ DATA 去重缩减。
    原项目说明：部分场景在 PSP 上约 30 FPS，复杂场景会更慢并可能跳帧；
    使用原版 PSP 的慢速记忆棒时，首次读盘和过场读取也会偏慢。
 6. 在 PSP 实机 XMB 或 PPSSPP 的 XMB 界面选中「Persona 4」图标时，会播放内置
-   背景音乐（取自游戏自带开场动画音轨《Pursuing My True Self》的 29.2 秒
-   无缝循环片段，ATRAC3 132 kbps）；普通游戏列表界面不播放。
-   v1.0 在 PSP 实机 XMB 与 PPSSPP XMB 界面实测可播放；v1.1 沿用同一段 SND0，尚未重新实机复测；
+   背景音乐（《Heartbeat, Heartbreak》0:00–1:15 循环片段，ATRAC3plus 48 kbps，
+   452,924 字节；PSP 的 SND0.AT3 上限 500 KB，75 秒只能以 48 kbps 装入）；
+   普通游戏列表界面不播放。v1.1.2 尚未在 PSP 实机复测 XMB 音乐；
    若未播放也不影响游戏启动。
 
 
@@ -97,7 +97,7 @@ START  打开菜单 / 对话推进；过场动画中 START 或 × 可跳过
 六、遇到问题时
 ------------------------------------------------------------
 · 黑屏 / 卡在启动：确认 P4 文件夹完整、路径不含特殊符号，并关闭旧存档状态后重启；
-  请确认关键文件与本版校验值一致：EBOOT.PBP 为 D816FD79C877B0F8，p4data.bin 为 F16C018A6037BCB3，p4static.bin 为 8BA10B6CA9C0B96B，DATA.1 为 F50901C0E77668AB，BTL.0 为 7CA53215E0516415，SOUND/audio.idx 为 F654C4D51E288519，SOUND/AUDIO.0 为 3038EB4FBF5FA398。
+  请确认关键文件与本版校验值一致：EBOOT.PBP 为 D459E13E4AA51FE2，p4data.bin 为 083B4B7E3D1CCDF4，p4static.bin 为 8BA10B6CA9C0B96B，DATA.1 为 8EB04DBDB8BA7CC9，BTL.0 为 C605499DFF7EA360，SOUND/audio.idx 为 F654C4D51E288519，SOUND/AUDIO.0 为 3038EB4FBF5FA398。
 · 没有声音 / 过场异常：确认 P4\SOUND 与 P4\VIDEO 文件夹完整（SOUND 应有 AUDIO.0、audio.idx 等 12 个文件，VIDEO 应有 42 个文件）；b959 已移除 ENV.0 与 BGM.0，这是正常的。再检查 PPSSPP 音频设置，或换用较新的 PPSSPP 版本。
 · 画面显示旧文本、旧图标：不要读旧即时存档，退出后从正常存档重新进入。
 · 模拟器报错：请先确认是 PPSSPP 版本问题，本包不包含 PPSSPP 本体。
